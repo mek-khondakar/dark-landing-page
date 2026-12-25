@@ -2,7 +2,7 @@
 
 A front-end assignment for a product landing page with a dark-themed preview, sample statistics, reviews and a contact form.
 
-[GitHub Pages](https://mek-khondakar.github.io/first-assignment/) · Coursework prototype; testimonials and metrics are samples.
+[GitHub Pages](https://mek-khondakar.github.io/dark-landing-page/) · Coursework prototype; testimonials and metrics are samples.
 
 ## Desktop preview
 
