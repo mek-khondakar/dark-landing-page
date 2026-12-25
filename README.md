@@ -4,6 +4,12 @@ A front-end assignment for a product landing page with a dark-themed preview, sa
 
 [GitHub Pages](https://mek-khondakar.github.io/first-assignment/) · Coursework prototype; testimonials and metrics are samples.
 
+## Desktop preview
+
+![Desktop screenshot of the live landing page](docs/desktop-preview.jpg)
+
+*Captured from the live site in a desktop browser.*
+
 ## Features and learning outcomes
 - Semantic page layout and section navigation
 - Responsive CSS for smaller screens
