@@ -3,34 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dark Landing Page — Front-end Assignment</title>
+    <meta name="description" content="A responsive landing page coursework demo with a product preview and sample contact form.">
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body class="body-colour">
+<p class="demo-note" role="note">Coursework demo: product metrics, testimonials and contact controls are illustrative.</p>
     
-    <header class="header-bg">
+    <header id="home" class="header-bg">
         
         <nav class="up">
             <h3 class="nav-title">LOGO</h3>
-            <button class="btn-primary">Sign Up</button>
+            <a class="btn-primary" href="#contact">Sign Up</a>
         </nav>
         <div class="banner">
-            <h3 class="banner-description">Cool Dark UI Template for Webflow,<br>Agencies!Stay Focused</h3>
-            <button class="btn-primary">Stay Focused</button>
+            <h3 class="banner-description">Cool Dark UI Template for Webflow,<br>Agencies! Stay Focused</h3>
+            <a class="btn-primary" href="#preview">Stay Focused</a>
             
 
         </div>
         </header>
     <main>
-        <section class="second-page">
+        <section id="preview" class="second-page">
             <div class="second-cover">
             <h3 class="second-page-hed">See It in Action</h3>
             <p class="second-page-p">Explore the live preview and imagine your,<br>brand in this bold new look.</p>
-            <button class="btn-primary">Launch Live Preview</button>
+            <a class="btn-primary" href="picture/wc-big.png" target="_blank" rel="noopener">View Preview</a>
             </div>
             <img class="second-pic" src="picture/wc-mini.png" alt="">
         </section>
-        <section class="third-page">
+        <section id="about" class="third-page">
             <div class="over-section">
             <div class="third-title">Joined Thousands of Productive Users</div>
             <div class="item">
@@ -49,7 +51,7 @@
             </div>
             </div>           
         </section>
-        <section class="forth-page">
+        <section id="reviews" class="forth-page">
             <div class="forth-title">What our users say</div>
             <div class="skill">
             <div class="skill-rank">
@@ -108,31 +110,32 @@
             <div class="cover-details">
             <div class="fifth-title">Ready to focus better</div>
             <div class="fifth-paragrap">This template instantly leveled up our presence.” – Studio Vertex</div>
-            <button class="btn-fifth">Ger Started Free</button>            
+            <a class="btn-fifth" href="#contact">Get Started Free</a>            
             </div>
             <img class="fifth-pic" src="picture/wc-big.png" alt="">
             </div>
 
         </section>
-        <section class="contact-section">
+        <section id="contact" class="contact-section">
         <div class="contact-text">
             <h2>Let's Get in<br>Touch</h2>
         </div>
-        <div class="contact-form">
+        <form id="demo-form" class="contact-form">
             <div class="form-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" placeholder="example@email.com">
+                <input type="email" id="email" required placeholder="example@email.com">
             </div>
             <div class="form-group">
                 <label for="name">Name</label>
-                <input type="text" id="name" placeholder="full name">
+                <input type="text" id="name" required placeholder="full name">
             </div>
             <div class="form-group">
                 <label for="message">Message</label>
-                <textarea id="message" placeholder="write your message...."></textarea>
+                <textarea id="message" required placeholder="write your message...."></textarea>
             </div>
-            <button class="submit-btn">Get in Touch</button>
-        </div>
+            <button class="submit-btn" type="submit">Try demo</button>
+            <p id="form-status" role="status"></p>
+        </form>
         </section>
     </main>
     <footer>
@@ -145,10 +148,10 @@
                 </div>
                 <nav class="last-ul">
                 
-                    <a class="title-list" href="#">Home</a>
-                    <a class="title-list" href="#">About</a>
-                    <a class="title-list" href="#">How it Works</a>
-                    <a class="title-list" href="#">Services</a>
+                    <a class="title-list" href="#home">Home</a>
+                    <a class="title-list" href="#about">About</a>
+                    <a class="title-list" href="#preview">How it Works</a>
+                    <a class="title-list" href="#contact">Contact</a>
                     
                 </nav>
             </div>
@@ -156,5 +159,6 @@
 
     </footer>
     
+<script>document.getElementById('demo-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-status').textContent='Demo only: no message was sent.';});</script>
 </body>
 </html>
